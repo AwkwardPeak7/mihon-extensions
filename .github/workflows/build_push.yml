@@ -78,6 +78,6 @@ jobs:
           PYTHONDONTWRITEBYTECODE: 1
         run: |
           cd repo
-          pip install protobuf
+          python -m pip install --user --upgrade protobuf
           python -u ../repo/.github/scripts/publish-repo.py "${{ github.event.client_payload.sha || github.sha }}"
 
