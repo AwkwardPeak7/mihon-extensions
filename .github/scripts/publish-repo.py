@@ -241,6 +241,7 @@ index = index_pb2.Index(
     contact=index_pb2.Contact(
         website="https://github.com/AwkwardPeak7/mihon-extensions"
     ),
+    iconUrl="https://avatars.githubusercontent.com/u/48650614",
     extensionList=index_pb2.ExtensionList(extensions=final_extensions),
 )
 
