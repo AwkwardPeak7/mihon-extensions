@@ -12,13 +12,13 @@
         "name": "MANGA Plus (APP)",
         "packageName": "io.github.awkwardpeak.extension.all.mangaplus",
         "resources": {
-          "apkUrl": "https://github.com/AwkwardPeak7/mihon-extensions/releases/download/b04d9b1/tachiyomi-all.mangaplus-v1.6.25.apk",
+          "apkUrl": "https://github.com/AwkwardPeak7/mihon-extensions/releases/download/2e46618/tachiyomi-all.mangaplus-v1.6.26.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/AwkwardPeak7/mihon-extensions@repo/icons/src/en/mangaplus/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/AwkwardPeak7/mihon-extensions/releases/download/b04d9b1/tachiyomi-all.mangaplus-v1.6.25.jar"
+          "jarUrl": "https://github.com/AwkwardPeak7/mihon-extensions/releases/download/2e46618/tachiyomi-all.mangaplus-v1.6.26.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106025",
-        "versionName": "1.6.25",
+        "versionCode": "106026",
+        "versionName": "1.6.26",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -33,13 +33,13 @@
         "name": "INKR (APP)",
         "packageName": "io.github.awkwardpeak.extension.en.inkr",
         "resources": {
-          "apkUrl": "https://github.com/AwkwardPeak7/mihon-extensions/releases/download/b04d9b1/tachiyomi-en.inkr-v1.6.4.apk",
+          "apkUrl": "https://github.com/AwkwardPeak7/mihon-extensions/releases/download/2e46618/tachiyomi-en.inkr-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/AwkwardPeak7/mihon-extensions@repo/icons/src/en/inkr/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/AwkwardPeak7/mihon-extensions/releases/download/b04d9b1/tachiyomi-en.inkr-v1.6.4.jar"
+          "jarUrl": "https://github.com/AwkwardPeak7/mihon-extensions/releases/download/2e46618/tachiyomi-en.inkr-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

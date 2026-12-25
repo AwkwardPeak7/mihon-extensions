@@ -1,22 +1,22 @@
 {
   "io.github.awkwardpeak.extension.all.mangaplus": {
     "apk": {
-      "name": "tachiyomi-all.mangaplus-v1.6.25.apk",
-      "sha256": "878950853f2326f1664b7699b5f42162a04174021fd386946154c4286a69725c"
+      "name": "tachiyomi-all.mangaplus-v1.6.26.apk",
+      "sha256": "d98bead14550f1c1f2cefebe12c350546fbe0f6de7f5cfdb6a12e1ff017ca174"
     },
     "jar": {
-      "name": "tachiyomi-all.mangaplus-v1.6.25.jar",
-      "sha256": "7517c2ab7834a512f0a0371cd9e045d5543c807201c73bc190cc98fca232f94e"
+      "name": "tachiyomi-all.mangaplus-v1.6.26.jar",
+      "sha256": "cfa6599ae6c79545078a1d8372ac5c1f3f8e5574da8a654a921152b0f936f443"
     }
   },
   "io.github.awkwardpeak.extension.en.inkr": {
     "apk": {
-      "name": "tachiyomi-en.inkr-v1.6.4.apk",
-      "sha256": "7e66368de751006929c44fe7cdd579eb2e79d5de79970e654f823f9e9265e35a"
+      "name": "tachiyomi-en.inkr-v1.6.5.apk",
+      "sha256": "f60ace9051d53a7460f20039fb58d3351251c2a962672409f87f9a62e6652ee1"
     },
     "jar": {
-      "name": "tachiyomi-en.inkr-v1.6.4.jar",
-      "sha256": "558fc32bc706818ac11e5b9256095243468cbb6eda9d13abfd69246381f026c0"
+      "name": "tachiyomi-en.inkr-v1.6.5.jar",
+      "sha256": "4b262723338615c220368e7e672ad5a9d573b8c2c3cf5873a3140bcab590ea58"
     }
   }
 }
