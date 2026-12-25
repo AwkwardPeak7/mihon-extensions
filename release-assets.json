@@ -21,12 +21,12 @@
   },
   "io.github.awkwardpeak.extension.en.webtoons": {
     "apk": {
-      "name": "tachiyomi-en.webtoons-v1.6.1.apk",
-      "sha256": "10da1d0c23429e2c3793812e53194c97e2f3a90c9a9f65c9636d677dcd8cf7b1"
+      "name": "tachiyomi-en.webtoons-v1.6.2.apk",
+      "sha256": "0c068a282840e3af6d762b81086a968d23ab81c3d512e3bf66bc9350c07f1ece"
     },
     "jar": {
-      "name": "tachiyomi-en.webtoons-v1.6.1.jar",
-      "sha256": "a5a7c6be467f48aca4fb3e9d682f2fe26c30a6c87ade300842cfefbc4c49bbcc"
+      "name": "tachiyomi-en.webtoons-v1.6.2.jar",
+      "sha256": "1fdcd568f59c251114116ec5f357df6763f6c59331e38597a5d0c6af025a038b"
     }
   }
 }
