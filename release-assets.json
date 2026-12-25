@@ -18,5 +18,15 @@
       "name": "tachiyomi-en.inkr-v1.6.5.jar",
       "sha256": "4b262723338615c220368e7e672ad5a9d573b8c2c3cf5873a3140bcab590ea58"
     }
+  },
+  "io.github.awkwardpeak.extension.en.webtoons": {
+    "apk": {
+      "name": "tachiyomi-en.webtoons-v1.6.1.apk",
+      "sha256": "10da1d0c23429e2c3793812e53194c97e2f3a90c9a9f65c9636d677dcd8cf7b1"
+    },
+    "jar": {
+      "name": "tachiyomi-en.webtoons-v1.6.1.jar",
+      "sha256": "a5a7c6be467f48aca4fb3e9d682f2fe26c30a6c87ade300842cfefbc4c49bbcc"
+    }
   }
 }

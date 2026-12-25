@@ -49,6 +49,27 @@
             "homeUrl": "https://comics.inkr.com"
           }
         ]
+      },
+      {
+        "name": "WEBTOON (APP)",
+        "packageName": "io.github.awkwardpeak.extension.en.webtoons",
+        "resources": {
+          "apkUrl": "https://github.com/AwkwardPeak7/mihon-extensions/releases/download/cd0ec91/tachiyomi-en.webtoons-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/AwkwardPeak7/mihon-extensions@repo/icons/src/en/webtoons/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/AwkwardPeak7/mihon-extensions/releases/download/cd0ec91/tachiyomi-en.webtoons-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2522335540328470744",
+            "name": "WEBTOON (APP)",
+            "language": "en",
+            "homeUrl": "https://www.webtoons.com"
+          }
+        ]
       }
     ]
   }
